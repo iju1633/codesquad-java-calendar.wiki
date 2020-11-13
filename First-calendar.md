@@ -8,7 +8,7 @@ public class Calendar {
 
 	public static void main(String[] args) {
 		
-		System.out.println("일  월  화  수 목  금  토"); // \n 안해도 같은 결과
+		System.out.println("일  월  화  수 목  금  토"); // \n 안해도 같은 결과, 같은줄에 쓸 때 \n 필요!!
 		System.out.println("\n--------------------");
 		System.out.println("\n 1  2  3  4  5  6  7");
 		System.out.println("\n 8  9 10 11 12 13 14");
